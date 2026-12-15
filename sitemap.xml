@@ -7,6 +7,10 @@
   <url><loc>https://network.solytics.de/de/tour/5/</loc></url>
   <url><loc>https://network.solytics.de/de/tour/6/</loc></url>
   <url><loc>https://network.solytics.de/de/explore/</loc></url>
+  <url><loc>https://network.solytics.de/de/structures/random/</loc></url>
+  <url><loc>https://network.solytics.de/de/structures/small-world/</loc></url>
+  <url><loc>https://network.solytics.de/de/structures/scale-free/</loc></url>
+  <url><loc>https://network.solytics.de/de/structures/hierarchical/</loc></url>
   <url><loc>https://network.solytics.de/en/tour/1/</loc></url>
   <url><loc>https://network.solytics.de/en/tour/2/</loc></url>
   <url><loc>https://network.solytics.de/en/tour/3/</loc></url>
@@ -14,6 +18,10 @@
   <url><loc>https://network.solytics.de/en/tour/5/</loc></url>
   <url><loc>https://network.solytics.de/en/tour/6/</loc></url>
   <url><loc>https://network.solytics.de/en/explore/</loc></url>
+  <url><loc>https://network.solytics.de/en/structures/random/</loc></url>
+  <url><loc>https://network.solytics.de/en/structures/small-world/</loc></url>
+  <url><loc>https://network.solytics.de/en/structures/scale-free/</loc></url>
+  <url><loc>https://network.solytics.de/en/structures/hierarchical/</loc></url>
   <url><loc>https://network.solytics.de/reports/ba_powerlaw.html</loc></url>
   <url><loc>https://network.solytics.de/reports/en/ba_powerlaw.html</loc></url>
   <url><loc>https://network.solytics.de/reports/network_metrics.html</loc></url>
