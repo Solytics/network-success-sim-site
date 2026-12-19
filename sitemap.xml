@@ -11,6 +11,10 @@
   <url><loc>https://network.solytics.de/de/structures/small-world/</loc></url>
   <url><loc>https://network.solytics.de/de/structures/scale-free/</loc></url>
   <url><loc>https://network.solytics.de/de/structures/hierarchical/</loc></url>
+  <url><loc>https://network.solytics.de/de/spreading/random/</loc></url>
+  <url><loc>https://network.solytics.de/de/spreading/small-world/</loc></url>
+  <url><loc>https://network.solytics.de/de/spreading/scale-free/</loc></url>
+  <url><loc>https://network.solytics.de/de/spreading/hierarchical/</loc></url>
   <url><loc>https://network.solytics.de/en/tour/1/</loc></url>
   <url><loc>https://network.solytics.de/en/tour/2/</loc></url>
   <url><loc>https://network.solytics.de/en/tour/3/</loc></url>
@@ -22,6 +26,10 @@
   <url><loc>https://network.solytics.de/en/structures/small-world/</loc></url>
   <url><loc>https://network.solytics.de/en/structures/scale-free/</loc></url>
   <url><loc>https://network.solytics.de/en/structures/hierarchical/</loc></url>
+  <url><loc>https://network.solytics.de/en/spreading/random/</loc></url>
+  <url><loc>https://network.solytics.de/en/spreading/small-world/</loc></url>
+  <url><loc>https://network.solytics.de/en/spreading/scale-free/</loc></url>
+  <url><loc>https://network.solytics.de/en/spreading/hierarchical/</loc></url>
   <url><loc>https://network.solytics.de/reports/ba_powerlaw.html</loc></url>
   <url><loc>https://network.solytics.de/reports/en/ba_powerlaw.html</loc></url>
   <url><loc>https://network.solytics.de/reports/network_metrics.html</loc></url>
@@ -30,4 +38,6 @@
   <url><loc>https://network.solytics.de/reports/en/fitness.html</loc></url>
   <url><loc>https://network.solytics.de/reports/robustness.html</loc></url>
   <url><loc>https://network.solytics.de/reports/en/robustness.html</loc></url>
+  <url><loc>https://network.solytics.de/reports/spread.html</loc></url>
+  <url><loc>https://network.solytics.de/reports/en/spread.html</loc></url>
 </urlset>
